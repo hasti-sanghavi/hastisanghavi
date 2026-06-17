@@ -249,7 +249,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:500;padding:16px 48px;display:fl
       <p class="project-name">Interior Style Transformer</p>
       <p class="project-desc">Generates the same room interior across multiple design styles while keeping the layout consistent. Built as a course assignment using a ComfyUI workflow developed end-to-end.</p>
       <div class="tags"><span class="tag">ComfyUI</span><span class="tag">Image Generation</span><span class="tag">Stable Diffusion</span></div>
-      <div class="project-links"><a href="https://www.notion.so/Assignment-1-Advanced-Image-Generation-Techniques-Submission-Template-1-260c98cd52fb80bda4e6c769173ae5e8" target="_blank" class="project-link">Notion &#8594;</a></div>
+      <div class="project-links"><a href="https://www.notion.so/Assignment-1-Advanced-Image-Generation-Techniques-Submission-Template-1-260c98cd52fb80bda4e6c769173ae5e8?source=copy_link" target="_blank" class="project-link">Notion &#8594;</a></div>
     </div>
     <div class="project-card">
       <span class="project-icon">&#129518;</span><span class="project-date">Sep 2025</span>
@@ -399,10 +399,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:500;padding:16px 48px;display:fl
         </div>
       </div></div></div>
     </div>
-    <div class="phase reveal-left active" id="ph4">
+    <div class="phase reveal-left" id="ph4">
       <div class="phase-header" onclick="togglePhase('ph4')">
-        <div class="phase-dot" style="border-color:var(--gold2);color:var(--gold2);">4</div>
-        <div class="phase-meta"><p class="phase-period">Apr 2025 - Present</p><h3 class="phase-role">Assistant Manager - <span style="color:var(--gold)">Year 2</span></h3></div>
+        <div class="phase-dot">4</div>
+        <div class="phase-meta"><p class="phase-period">Apr 2025 - Mar 2026</p><h3 class="phase-role">Assistant Manager - Year 2</h3></div>
         <button class="phase-toggle">+</button>
       </div>
       <div class="phase-body"><div class="phase-content"><div class="phase-cols">
@@ -422,6 +422,30 @@ nav{position:fixed;top:0;left:0;right:0;z-index:500;padding:16px 48px;display:fl
           <div class="ach-pill"><strong>&#8377;20L+ payroll savings</strong> via automation</div>
           <div class="ach-pill"><strong>One Profile</strong> - learners no longer re-enter details</div>
           <div class="ach-pill"><strong>SPL upsell</strong> - new revenue stream from existing learners</div>
+        </div>
+      </div></div></div>
+    </div>
+    <div class="phase reveal-left active" id="ph5">
+      <div class="phase-header" onclick="togglePhase('ph5')">
+        <div class="phase-dot" style="border-color:var(--gold2);color:var(--gold2);">5</div>
+        <div class="phase-meta"><p class="phase-period">Apr 2026 - Present</p><h3 class="phase-role"><span style="color:var(--gold)">Manager</span> - Product &amp; MIS</h3></div>
+        <button class="phase-toggle">+</button>
+      </div>
+      <div class="phase-body"><div class="phase-content"><div class="phase-cols">
+        <div><p class="col-title">Responsibilities</p><ul class="phase-items">
+          <li>Led the launch of multiple executive education programs in partnership with IIT Kharagpur, driving end-to-end product configuration, operational readiness, and stakeholder alignment</li>
+          <li>Collaborated with Product and Engineering teams to define, prioritize, and launch platform features required to support new program offerings and learner journeys</li>
+          <li>Gathered business requirements from university stakeholders and translated them into functional specifications, ensuring alignment between academic needs and platform capabilities</li>
+          <li>Partnered with cross-functional teams to conduct UAT, identify product gaps, prioritize enhancements, and drive feature releases</li>
+          <li>Designed and implemented vendor onboarding and invoicing automation workflows, reducing manual effort, mitigating fraud risks, and accelerating payment processing cycles</li>
+          <li>Spearheaded internal operations automation initiatives that improved scalability, reduced turnaround times, and enhanced stakeholder experience</li>
+          <li>Managed multiple stakeholders across Product, Technology, Operations, Finance, and external university partners to ensure successful project execution and delivery</li>
+        </ul></div>
+        <div><p class="col-title">Key Achievements</p>
+          <div class="ach-pill">&#127942; <strong>Promoted to Manager</strong> - Product &amp; MIS, April 2026</div>
+          <div class="ach-pill">Launched <strong>multiple executive education programs</strong> with IIT Kharagpur</div>
+          <div class="ach-pill">Built <strong>vendor onboarding &amp; invoicing automation</strong> - reduced manual effort &amp; fraud risk</div>
+          <div class="ach-pill">Drove <strong>cross-functional alignment</strong> across Product, Tech, Ops, Finance &amp; university partners</div>
         </div>
       </div></div></div>
     </div>
@@ -675,7 +699,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:500;padding:16px 48px;display:fl
   <div style="width:50px;height:1px;background:var(--gold);margin:28px auto;"></div>
   <p style="font-size:14px;color:var(--muted);">4+ years of impact at upGrad. 6 personal projects. Always building, always learning.</p>
   <span style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--gold);margin-top:36px;display:block;">Hasti Sanghavi</span>
-  <p style="font-size:12px;color:var(--muted);letter-spacing:0.1em;margin-top:4px;">Assistant Manager - Product &amp; MIS · upGrad Education Pvt. Ltd</p>
+  <p style="font-size:12px;color:var(--muted);letter-spacing:0.1em;margin-top:4px;">Manager - Product &amp; MIS · upGrad Education Pvt. Ltd</p>
 </div>
 
 <!-- CONTACT -->
@@ -755,8 +779,8 @@ const co = new IntersectionObserver((entries) => {
 }, { threshold: 0.2 });
 document.querySelectorAll('.impact-grid').forEach(el => co.observe(el));
 
-// Open phase 4 by default
-document.getElementById('ph4').classList.add('active');
+// Open phase 5 by default
+document.getElementById('ph5').classList.add('active');
 
 // Center-zoom for appreciation slider
 function updateCenter() {
